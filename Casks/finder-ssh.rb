@@ -1,6 +1,6 @@
 cask "finder-ssh" do
-  version "0.10.1"
-  sha256 "5d01b324e7dcc85757d00795fd4f9a3b182f891abaf2aade5b707bca74a43762"
+  version "0.10.2"
+  sha256 "f5e05a8c1491d8a1aca2f269b268bf2e608651a8a8a3d2b106538ba5ac49ec1c"
 
   url "https://github.com/zufolo441/FinderSSH/releases/download/v#{version}/FinderSSH-#{version}.dmg"
   name "Finder SSH"
