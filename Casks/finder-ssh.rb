@@ -7,7 +7,7 @@ cask "finder-ssh" do
   desc "Browse remote file systems over SSH/SFTP like in the Finder"
   homepage "https://github.com/zufolo441/FinderSSH"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "FinderSSH.app"
 
