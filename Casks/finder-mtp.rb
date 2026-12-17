@@ -1,6 +1,6 @@
 cask "finder-mtp" do
-  version "0.10.0"
-  sha256 "bfd0a06dd7331fa57e18d6a2bb6150578b56abeb066179152774a65126e77319"
+  version "0.20.2"
+  sha256 "580bd86d490f281921348a9e45d84e8236d934d8cdee209283a3ec2f124d81fe"
 
   url "https://github.com/zufolo441/FinderMTP/releases/download/v#{version}/FinderMTP-#{version}.dmg"
   name "Finder MTP"
