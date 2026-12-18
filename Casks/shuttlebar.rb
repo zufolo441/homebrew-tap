@@ -1,6 +1,6 @@
 cask "shuttlebar" do
-  version "0.10.1"
-  sha256 "2a691daef0f18a1da820310b4343a951c01e9843e25fff101a66b40e99e36d3c"
+  version "0.11.2"
+  sha256 "c6e474d26070a6e857bc821250835be10d997ecbaf33631a9f2788972cf81c6f"
 
   url "https://github.com/zufolo441/ShuttleBar/releases/download/v#{version}/ShuttleBar-#{version}.dmg"
   name "ShuttleBar"
