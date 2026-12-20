@@ -1,6 +1,6 @@
 cask "shuttlebar" do
-  version "0.13.4"
-  sha256 "11165fab1889ee2c198beaf138c5af64cc4264f8918194bb50616b6106f83a26"
+  version "0.14.5"
+  sha256 "fddde7eb5a781c706a237c4c34832768e8937b03a723bc4a7c1c1a46196494a1"
 
   url "https://github.com/zufolo441/ShuttleBar/releases/download/v#{version}/ShuttleBar-#{version}.dmg"
   name "ShuttleBar"
@@ -8,7 +8,7 @@ cask "shuttlebar" do
   homepage "https://github.com/zufolo441/ShuttleBar"
 
   depends_on formula: "sshuttle"
-  depends_on macos: :sequoia
+  depends_on macos: :ventura
 
   app "ShuttleBar.app"
 
