@@ -1,6 +1,6 @@
 cask "cablepeek-intel" do
   version "0.16.1"
-  sha256 "f9d944246933f2299b2c45d01d8ba74539f6088a7f34513f9391d0a3f74c1341"
+  sha256 "ea50cc09886160a584aa06144eb39021c85af979f09876e684e2aeecb5b81f76"
 
   url "https://github.com/zufolo441/cablepeek/releases/download/v#{version}/CablePeek-#{version}.dmg"
   name "CablePeek"
