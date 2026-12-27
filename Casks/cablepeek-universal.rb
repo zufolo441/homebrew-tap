@@ -1,4 +1,4 @@
-cask "cablepeek-intel" do
+cask "cablepeek-universal" do
   version "0.16.1"
   sha256 "ea50cc09886160a584aa06144eb39021c85af979f09876e684e2aeecb5b81f76"
 
@@ -9,7 +9,7 @@ cask "cablepeek-intel" do
 
   # L'app si aggiorna da sola dalle release di zufolo441/cablepeek.
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "CablePeek.app"
 
